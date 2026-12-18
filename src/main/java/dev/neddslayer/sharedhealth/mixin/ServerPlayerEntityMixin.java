@@ -46,7 +46,7 @@ public abstract class ServerPlayerEntityMixin extends PlayerEntity {
 
     @Inject(method = "onDeath", at = @At("TAIL"))
     public void killEveryoneOnDeath(DamageSource damageSource, CallbackInfo ci) {
-        this.getServerWorld().getPlayers().forEach(LivingEntity::kill);
+        this.getServer().getPlayerManager().getPlayerList().forEach(LivingEntity::kill);
         SHARED_HEALTH.get(this.getScoreboard()).setHealth(20.0f);
         SHARED_HUNGER.get(this.getScoreboard()).setHunger(20);
 		SHARED_SATURATION.get(this.getScoreboard()).setSaturation(20.0f);
