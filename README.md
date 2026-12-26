@@ -17,6 +17,7 @@ A Fabric Minecraft mod that syncs your health and hunger across the entire serve
 
 Download the Minecraft 1.21.1 build from the [GitHub Releases](https://github.com/LukiEnLive/sharedhealth/releases) page.
 Pushing a tag named `sharedhealth-*` builds the mod with Java 21 and publishes the JAR as a release asset.
+Install the mod on the server and on each client to display damage notifications above the hotbar.
 
 ---
 </div>

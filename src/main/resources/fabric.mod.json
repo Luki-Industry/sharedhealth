@@ -15,6 +15,9 @@
     "main": [
       "dev.neddslayer.sharedhealth.SharedHealth"
     ],
+    "client": [
+      "dev.neddslayer.sharedhealth.client.SharedHealthClient"
+    ],
     "cardinal-components": [
       "dev.neddslayer.sharedhealth.components.SharedComponentsInitializer"
     ]

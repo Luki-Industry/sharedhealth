@@ -7,6 +7,16 @@
   "gamerule.shareHunger.enabled": "Shared hunger has been enabled!",
   "gamerule.shareHunger.disabled": "Shared hunger has been disabled!",
   "gamerule.limitHealth": "Limit maximum health to 20",
-  "gamerule.limitHealth.description": "Disable this for compatibility with some mods"
+  "gamerule.limitHealth.description": "Disable this for compatibility with some mods",
+  "sharedhealth.damage.actionbar": "%s  -%s %s  %s",
+  "sharedhealth.damage.cause.fire": "fire",
+  "sharedhealth.damage.cause.lava": "lava",
+  "sharedhealth.damage.cause.fall": "fall damage",
+  "sharedhealth.damage.cause.drowning": "drowning",
+  "sharedhealth.damage.cause.starvation": "starvation",
+  "sharedhealth.damage.cause.cactus": "a cactus",
+  "sharedhealth.damage.cause.freezing": "freezing",
+  "sharedhealth.damage.cause.suffocation": "suffocation",
+  "sharedhealth.damage.cause.explosion": "an explosion"
 }
 

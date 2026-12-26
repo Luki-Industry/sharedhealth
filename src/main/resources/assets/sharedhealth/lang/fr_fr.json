@@ -1,0 +1,20 @@
+{
+  "gamerule.shareHealth": "Partager la santé entre tous les joueurs",
+  "gamerule.shareHealth.enabled": "La santé partagée a été activée !",
+  "gamerule.shareHealth.disabled": "La santé partagée a été désactivée !",
+  "gamerule.shareHunger": "Partager la faim entre tous les joueurs",
+  "gamerule.shareHunger.enabled": "La faim partagée a été activée !",
+  "gamerule.shareHunger.disabled": "La faim partagée a été désactivée !",
+  "gamerule.limitHealth": "Limiter la santé maximale à 20",
+  "gamerule.limitHealth.description": "Désactivez cette règle pour la compatibilité avec certains mods",
+  "sharedhealth.damage.actionbar": "%s  −%s %s  %s",
+  "sharedhealth.damage.cause.fire": "du feu",
+  "sharedhealth.damage.cause.lava": "de la lave",
+  "sharedhealth.damage.cause.fall": "une chute",
+  "sharedhealth.damage.cause.drowning": "la noyade",
+  "sharedhealth.damage.cause.starvation": "la faim",
+  "sharedhealth.damage.cause.cactus": "un cactus",
+  "sharedhealth.damage.cause.freezing": "du gel",
+  "sharedhealth.damage.cause.suffocation": "la suffocation",
+  "sharedhealth.damage.cause.explosion": "une explosion"
+}

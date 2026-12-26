@@ -10,6 +10,9 @@
     "SaturationStatusEffectMixin",
     "ServerPlayerEntityMixin"
   ],
+  "client": [
+    "client.InGameHudMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
